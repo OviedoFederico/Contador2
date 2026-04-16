@@ -1,0 +1,100 @@
+<section class="section" aria-labelledby="contacto-title">
+  <div class="container">
+    <header class="section__header">
+      <h2 id="contacto-title" class="section__title">Contacto</h2>
+      <p class="section__subtitle">Estamos para atenderlo — su consulta no molesta</p>
+    </header>
+    <div class="contact-main__cards">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 class="contact-card__title">Teléfono y WhatsApp</h3>
+          <p>
+            <a href="tel:+543513953137">+54 (351) 395-3137</a><br />
+            <a href="tel:+543516802047">+54 (351) 680-2047</a>
+          </p>
+          <div class="contact-card__wa contact-card__footer">
+            <a
+              class="btn btn--whatsapp"
+              href="https://wa.me/543513953137?text=Hola%2C%20quiero%20hacer%20una%20consulta%20contable."
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp — Línea 1</a
+            >
+            <a
+              class="btn btn--whatsapp btn--whatsapp-alt"
+              href="https://wa.me/543516802047?text=Hola%2C%20quiero%20hacer%20una%20consulta%20contable."
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp — Línea 2</a
+            >
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3 class="contact-card__title">Correo electrónico</h3>
+          <p>
+            <a href="mailto:estudio@aclif.com.ar">estudio@aclif.com.ar</a><br />
+            <a href="mailto:laura@aclif.com.ar">laura@aclif.com.ar</a>
+          </p>
+          <div class="contact-card__illustration contact-card__footer">
+            <img src="images/icono-correo.svg" alt="" width="140" height="140" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3 class="contact-card__title">Ubicación</h3>
+          <p>
+            Rufino Cuervo N°&nbsp;1085, 1°&nbsp;Piso, Oficina&nbsp;14<br />
+            X5009 Córdoba, Argentina
+          </p>
+          <p class="contact-card__map-link">
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Rufino+Cuervo+1085,+X5009+C%C3%B3rdoba,+Argentina"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Abrir en Google&nbsp;Maps</a
+            >
+          </p>
+          <div class="contact-card__map contact-card__footer">
+            <iframe
+              title="Ubicación: Rufino Cuervo N° 1085, 1° piso oficina 14, X5009 Córdoba"
+              class="contact-card__map-iframe"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=-31.3925175,-64.2205692&amp;z=18&amp;hl=es&amp;output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <form class="form" id="contactForm" action="#" method="post" novalidate>
+        <div class="form__row">
+          <label class="form__label" for="nombre">Nombre y apellido</label>
+          <input class="form__input" type="text" id="nombre" name="nombre" required autocomplete="name" />
+        </div>
+        <div class="form__row form__row--half">
+          <div>
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+          <div>
+            <label class="form__label" for="telefono">Teléfono</label>
+            <input class="form__input" type="tel" id="telefono" name="telefono" autocomplete="tel" />
+          </div>
+        </div>
+        <div class="form__row">
+          <label class="form__label" for="mensaje">Mensaje</label>
+          <textarea
+            class="form__input form__textarea"
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            required
+            placeholder="Cuéntenos brevemente su consulta…"
+          ></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">Enviar consulta</button>
+      </form>
+    </div>
+  </div>
+</section>
